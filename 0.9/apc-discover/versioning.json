@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-28T19:11:16.838Z",
+  "buildTime": "2026-12-28T19:33:16.630Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.95",
     "types": "1.0.0-alpha.95"
@@ -395,8 +395,8 @@
     },
     {
       "name": "Manhuaus",
-      "description": "Extension that pulls content from manhuaus.club.",
-      "version": "1.0.0-alpha.16",
+      "description": "Extension that pulls content from manhuaus.com.",
+      "version": "1.0.0-alpha.15",
       "icon": "icon.png",
       "language": "en",
       "contentRating": "SAFE",
